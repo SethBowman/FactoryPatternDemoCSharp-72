@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "FactoryPatternDemoCSharp-72/1.0.0": {
+        "runtime": {
+          "FactoryPatternDemoCSharp-72.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FactoryPatternDemoCSharp-72/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-72\FactoryPatternDemoCSharp-72\bin\Debug\net10.0\FactoryPatternDemoCSharp-72.exe
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-72\FactoryPatternDemoCSharp-72\bin\Debug\net10.0\FactoryPatternDemoCSharp-72.deps.json
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-72\FactoryPatternDemoCSharp-72\bin\Debug\net10.0\FactoryPatternDemoCSharp-72.runtimeconfig.json
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-72\FactoryPatternDemoCSharp-72\bin\Debug\net10.0\FactoryPatternDemoCSharp-72.dll
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-72\FactoryPatternDemoCSharp-72\bin\Debug\net10.0\FactoryPatternDemoCSharp-72.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-72\FactoryPatternDemoCSharp-72\obj\Debug\net10.0\FactoryPatternDemoCSharp-72.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-72\FactoryPatternDemoCSharp-72\obj\Debug\net10.0\FactoryPatternDemoCSharp-72.AssemblyInfoInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-72\FactoryPatternDemoCSharp-72\obj\Debug\net10.0\FactoryPatternDemoCSharp-72.AssemblyInfo.cs
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-72\FactoryPatternDemoCSharp-72\obj\Debug\net10.0\FactoryPatternDemoCSharp-72.csproj.CoreCompileInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-72\FactoryPatternDemoCSharp-72\obj\Debug\net10.0\FactoryPatternDemoCSharp-72.dll
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-72\FactoryPatternDemoCSharp-72\obj\Debug\net10.0\refint\FactoryPatternDemoCSharp-72.dll
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-72\FactoryPatternDemoCSharp-72\obj\Debug\net10.0\FactoryPatternDemoCSharp-72.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-72\FactoryPatternDemoCSharp-72\obj\Debug\net10.0\FactoryPatternDemoCSharp-72.genruntimeconfig.cache
+C:\Users\sethb\OneDrive\Desktop\repos\FactoryPatternDemoCSharp-72\FactoryPatternDemoCSharp-72\obj\Debug\net10.0\ref\FactoryPatternDemoCSharp-72.dll
